@@ -51,3 +51,9 @@ These scripts reproduce the figures from the numerical values supplied in the ma
 ## License
 
 MIT License.
+
+## Citation
+
+If you use this repository in your research, please cite the associated Software Impacts publication.
+
+Citation metadata is also available in `CITATION.cff`.
