@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "Improved ELBO-H for Energy-Efficient IIoT Edge Systems"
+type: software
+authors:
+  - family-names: "Chowlur Revanna"
+    given-names: "Jai Keerthy"
+version: "1.0.0"
+date-released: "2026-07-17"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/Improved-ELBO-H-IIoT"
